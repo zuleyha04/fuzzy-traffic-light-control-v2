@@ -1,0 +1,11 @@
+﻿Outer_Fold,Selection_Type,Features,Inner_RMSE
+1,Best_Single,x4,0.5481182299526681
+1,Best_Pair,x4 + Lane4_Share,0.395528689210796
+2,Best_Single,x4,0.6490658959258025
+2,Best_Pair,x4 + Total_Traffic,0.4273368142003334
+3,Best_Single,x4,0.6359602723395475
+3,Best_Pair,x4 + Other_Traffic,0.3945423793274495
+4,Best_Single,x4,0.5592560462622406
+4,Best_Pair,x4 + Total_Traffic,0.383317614004013
+5,Best_Single,x4,0.6479140128420051
+5,Best_Pair,x4 + Total_Traffic,0.4379484343085316

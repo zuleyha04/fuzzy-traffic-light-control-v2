@@ -1,0 +1,21 @@
+﻿Design,Output_Set,Type,Full_Activation_Centroid
+A_Original,Cok Kisa,Triangle,8.0
+A_Original,Kisa,Triangle,11.0
+A_Original,Orta,Triangle,14.000000000000002
+A_Original,Uzun,Triangle,18.0
+A_Original,Cok Uzun,Triangle,23.000000000000004
+B_RightShoulder,Cok Kisa,Triangle,8.0
+B_RightShoulder,Kisa,Triangle,11.0
+B_RightShoulder,Orta,Triangle,14.000000000000002
+B_RightShoulder,Uzun,Triangle,18.0
+B_RightShoulder,Cok Uzun,Right_Shoulder,25.140357894736848
+C_BothShoulders,Cok Kisa,Left_Shoulder,6.88888
+C_BothShoulders,Kisa,Triangle,11.0
+C_BothShoulders,Orta,Triangle,14.000000000000002
+C_BothShoulders,Uzun,Triangle,18.0
+C_BothShoulders,Cok Uzun,Right_Shoulder,25.140357894736848
+D_BothShoulders_Clipped,Cok Kisa,Left_Shoulder,6.88888
+D_BothShoulders_Clipped,Kisa,Triangle,11.0
+D_BothShoulders_Clipped,Orta,Triangle,14.000000000000002
+D_BothShoulders_Clipped,Uzun,Triangle,18.0
+D_BothShoulders_Clipped,Cok Uzun,Right_Shoulder,25.140357894736848

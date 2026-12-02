@@ -1,0 +1,11 @@
+﻿Variable,Label,Type,Left,Center,Right
+x4,Cok Az,Left_Shoulder,0.0,0.0,150.0
+x4,Az,Triangle,0.0,150.0,200.0
+x4,Orta,Triangle,150.0,200.0,260.0
+x4,Cok,Triangle,200.0,260.0,360.0
+x4,Cok Fazla,Right_Shoulder,260.0,360.0,360.0
+y4,Cok Kisa,Triangle,3.0,8.0,13.0
+y4,Kisa,Triangle,6.0,11.0,16.0
+y4,Orta,Triangle,9.0,14.0,19.0
+y4,Uzun,Triangle,13.0,18.0,23.0
+y4,Cok Uzun,Triangle,18.0,23.0,28.0

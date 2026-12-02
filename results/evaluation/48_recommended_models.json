@@ -1,0 +1,42 @@
+{
+    "Overall": {
+        "Model_ID": "Single_5__Traffic_Aware__Symmetric_5_Wide",
+        "Architecture": "Single_5",
+        "Own_Count": 5,
+        "Use_Other": false,
+        "Input_Design": "Traffic_Aware",
+        "Output_Design": "Symmetric_5_Wide",
+        "Output_Count": 5,
+        "Rule_Count": 5
+    },
+    "Best_Double": {
+        "Model_ID": "Double_5x3__Traffic_Aware__Symmetric_5_Wide",
+        "Architecture": "Double_5x3",
+        "Own_Count": 5,
+        "Use_Other": true,
+        "Input_Design": "Traffic_Aware",
+        "Output_Design": "Symmetric_5_Wide",
+        "Output_Count": 5,
+        "Rule_Count": 15
+    },
+    "Best_Single": {
+        "Model_ID": "Single_5__Traffic_Aware__Symmetric_5_Wide",
+        "Architecture": "Single_5",
+        "Own_Count": 5,
+        "Use_Other": false,
+        "Input_Design": "Traffic_Aware",
+        "Output_Design": "Symmetric_5_Wide",
+        "Output_Count": 5,
+        "Rule_Count": 5
+    },
+    "Selection_Policy": {
+        "Primary_Metric": "RMSE",
+        "RMSE_Tolerance": 0.05,
+        "Tie_Breakers": [
+            "Rule_Count",
+            "Unsupported_Rate",
+            "Weak_Rate",
+            "RMSE"
+        ]
+    }
+}

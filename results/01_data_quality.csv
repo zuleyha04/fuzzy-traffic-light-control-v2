@@ -1,0 +1,9 @@
+﻿Variable,Data_Type,Missing,Unique,Zero_Count,Negative_Count
+x1,int64,0,150,4,0
+x2,int64,0,186,1,0
+x3,int64,0,165,5,0
+x4,int64,0,199,1,0
+y1,int64,0,12,0,0
+y2,int64,0,15,0,0
+y3,int64,0,11,0,0
+y4,int64,0,16,0,0

@@ -1,0 +1,118 @@
+{
+  "model_id": "D_BothShoulders_Clipped",
+  "method": "Mamdani Min-Max / Centroid / Saturation",
+  "own_centers": [
+    0.0,
+    150.0,
+    200.0,
+    260.0,
+    360.0
+  ],
+  "other_centers": [
+    0.0,
+    430.0,
+    700.0
+  ],
+  "own_labels": [
+    "Cok Az",
+    "Az",
+    "Orta",
+    "Cok",
+    "Cok Fazla"
+  ],
+  "other_labels": [
+    "Az",
+    "Orta",
+    "Cok"
+  ],
+  "rule_matrix": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      3,
+      4
+    ]
+  ],
+  "output_universe": [
+    3,
+    30
+  ],
+  "step": 0.02,
+  "limits": [
+    8,
+    25
+  ],
+  "output_sets": [
+    {
+      "label": "Cok Kisa",
+      "type": "left_shoulder",
+      "parameters": [
+        3,
+        3,
+        8,
+        13
+      ]
+    },
+    {
+      "label": "Kisa",
+      "type": "triangle",
+      "parameters": [
+        6,
+        11,
+        16
+      ]
+    },
+    {
+      "label": "Orta",
+      "type": "triangle",
+      "parameters": [
+        9,
+        14,
+        19
+      ]
+    },
+    {
+      "label": "Uzun",
+      "type": "triangle",
+      "parameters": [
+        13,
+        18,
+        23
+      ]
+    },
+    {
+      "label": "Cok Uzun",
+      "type": "right_shoulder",
+      "parameters": [
+        18,
+        23,
+        30,
+        30
+      ]
+    }
+  ],
+  "training_samples": 402,
+  "rule_policy": "Original triangle-based training rules retained; output shapes changed afterward",
+  "evaluation": "Exploratory five-fold grouped CV; no independent external test",
+  "limits_basis": "Observed dataset range, not verified physical limits",
+  "dataset_sha256": "d99b4592a2362c3f6016d2b47e1aa59f9f2772e91427c6ddfcad89a27ddb276e"
+}

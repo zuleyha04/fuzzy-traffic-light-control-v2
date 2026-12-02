@@ -1,0 +1,13 @@
+﻿Design,Own_Count,Variable,Centers,Coverage_Check,Partition_Check
+Uniform,3,Own,"0.0,180.0,360.0",True,True
+Uniform,3,Other,"0.0,350.0,700.0",True,True
+Uniform,5,Own,"0.0,90.0,180.0,270.0,360.0",True,True
+Uniform,5,Other,"0.0,350.0,700.0",True,True
+Quantile,3,Own,"0.0,118.0,360.0",True,True
+Quantile,3,Other,"0.0,297.0,700.0",True,True
+Quantile,5,Own,"0.0,50.5,118.0,189.0,360.0",True,True
+Quantile,5,Other,"0.0,297.0,700.0",True,True
+Traffic_Aware,3,Own,"0.0,180.0,360.0",True,True
+Traffic_Aware,3,Other,"0.0,430.0,700.0",True,True
+Traffic_Aware,5,Own,"0.0,150.0,200.0,260.0,360.0",True,True
+Traffic_Aware,5,Other,"0.0,430.0,700.0",True,True

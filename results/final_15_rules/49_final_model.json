@@ -1,0 +1,118 @@
+{
+    "Model_ID": "Double_5x3__Traffic_Aware__Symmetric_5_Wide",
+    "Candidate": {
+        "Model_ID": "Double_5x3__Traffic_Aware__Symmetric_5_Wide",
+        "Architecture": "Double_5x3",
+        "Own_Count": 5,
+        "Use_Other": true,
+        "Input_Design": "Traffic_Aware",
+        "Output_Design": "Symmetric_5_Wide",
+        "Output_Count": 5,
+        "Rule_Count": 15
+    },
+    "Method": "Mamdani",
+    "AND": "Minimum",
+    "Implication": "Minimum",
+    "Aggregation": "Maximum",
+    "Defuzzification": "Centroid",
+    "Training_Samples": 402,
+    "Input_Variables": [
+        "x4",
+        "Other_Traffic"
+    ],
+    "Output_Variable": "y4",
+    "Own_Centers": [
+        0.0,
+        150.0,
+        200.0,
+        260.0,
+        360.0
+    ],
+    "Other_Centers": [
+        0.0,
+        430.0,
+        700.0
+    ],
+    "Own_Labels": [
+        "Cok Az",
+        "Az",
+        "Orta",
+        "Cok",
+        "Cok Fazla"
+    ],
+    "Other_Labels": [
+        "Az",
+        "Orta",
+        "Cok"
+    ],
+    "Output_Parameters": [
+        [
+            3.0,
+            8.0,
+            13.0
+        ],
+        [
+            6.0,
+            11.0,
+            16.0
+        ],
+        [
+            9.0,
+            14.0,
+            19.0
+        ],
+        [
+            13.0,
+            18.0,
+            23.0
+        ],
+        [
+            18.0,
+            23.0,
+            28.0
+        ]
+    ],
+    "Output_Labels": [
+        "Cok Kisa",
+        "Kisa",
+        "Orta",
+        "Uzun",
+        "Cok Uzun"
+    ],
+    "Output_Universe": [
+        3,
+        30
+    ],
+    "Output_Grid_Step": 0.02,
+    "Rule_Matrix": [
+        [
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            1
+        ],
+        [
+            0,
+            1,
+            2
+        ],
+        [
+            1,
+            2,
+            3
+        ],
+        [
+            3,
+            3,
+            4
+        ]
+    ],
+    "Dataset_SHA256": "d99b4592a2362c3f6016d2b47e1aa59f9f2772e91427c6ddfcad89a27ddb276e",
+    "Evaluation_Method": "Nested Group Cross-Validation",
+    "Selection_Constraint": "Two input variables",
+    "External_Test": false
+}

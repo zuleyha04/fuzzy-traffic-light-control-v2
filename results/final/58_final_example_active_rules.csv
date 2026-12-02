@@ -1,0 +1,3 @@
+﻿Rule_ID,Input1_Set,Input2_Set,Output_Set,Own_Membership,Other_Membership,Firing_Strength,Output_Index
+3,Orta,Not_Used,Kisa,0.5,1.0,0.5,1
+4,Cok,Not_Used,Uzun,0.5,1.0,0.5,3

@@ -1,0 +1,5 @@
+﻿Rule_ID,Input1_Set,Input2_Set,Output_Set,Own_Membership,Other_Membership,Firing_Strength,Output_Index
+8,Orta,Orta,Kisa,0.5,0.7407407407407407,0.5,1
+9,Orta,Cok,Orta,0.5,0.25925925925925924,0.25925925925925924,2
+11,Cok,Orta,Orta,0.5,0.7407407407407407,0.5,2
+12,Cok,Cok,Uzun,0.5,0.25925925925925924,0.25925925925925924,3

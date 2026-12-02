@@ -1,0 +1,5 @@
+﻿Selection_Type,Features,Selected_Folds,Selection_Percentage
+Best_Single,x4,5,100.0
+Best_Pair,x4 + Total_Traffic,3,60.0
+Best_Pair,x4 + Other_Traffic,1,20.0
+Best_Pair,x4 + Lane4_Share,1,20.0

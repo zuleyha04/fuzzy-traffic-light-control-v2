@@ -1,0 +1,6 @@
+﻿Rule_ID,Input1_Index,Input2_Index,Input1_Set,Input2_Set,Total_Support,Active_Samples,Effective_Samples,Weighted_Output,Support_Status,Output_Index,Output_Set,Output_Center,Rule_Source,Completion_Method,Quantization_Error
+1,0,0,Cok Az,Not_Used,142.32,254,187.57654697922212,8.316469926925238,Data_Supported,0,Cok Kisa,8.0,Data,Not_Required,0.31646992692523845
+2,1,0,Az,Not_Used,145.16,322,209.8377868795139,8.201846238633232,Data_Supported,0,Cok Kisa,8.0,Data,Not_Required,0.20184623863323203
+3,2,0,Orta,Not_Used,66.85333333333332,123,97.94282135655006,11.846130833665738,Data_Supported,1,Kisa,11.0,Data,Not_Required,0.8461308336657378
+4,3,0,Cok,Not_Used,41.64666666666667,79,63.146139793628265,16.726348647350726,Data_Supported,3,Uzun,18.0,Data,Not_Required,1.2736513526492743
+5,4,0,Cok Fazla,Not_Used,6.0200000000000005,23,13.641647218248892,20.975083056478404,Data_Supported,4,Cok Uzun,23.0,Data,Not_Required,2.024916943521596
